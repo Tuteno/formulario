@@ -1,0 +1,80 @@
+*{
+  background-color: #000000;
+}
+
+.body {
+      background: #111;
+      color: #39ff14;
+      font-family: 'Orbitron', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    h1, h2, label {
+      text-shadow: 0 0 7px #39ff14, 0 0 3px #fff;
+    }
+    .container {
+      background: rgba(0,0,0,0.85);
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 32px 24px;
+      border-radius: 16px;
+      box-shadow: 0 0 40px #39ff14, 0 0 6px #000000;
+      border: 2px solid #39ff14;
+    }
+    input[type="text"], input[type="email"], textarea, select {
+      width: 100%;
+      padding: 8px 12px;
+      margin: 8px 0 20px 0;
+      border: 2px solid #39ff14;
+      border-radius: 6px;
+      background: #222;
+      color: #39ff14;
+      font-size: 1em;
+      box-shadow: 0 0 8px #39ff14 inset;
+      transition: border-color 0.2s;
+    }
+    input[type="text"]:focus, input[type="email"]:focus, textarea:focus, select:focus {
+      border-color: #fff;
+      outline: none;
+    }
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+    .neon-btn {
+      background: #111;
+      color: #39ff14;
+      border: 2px solid #39ff14;
+      border-radius: 6px;
+      padding: 10px 24px;
+      font-size: 1em;
+      font-family: 'Orbitron', Arial, sans-serif;
+      cursor: pointer;
+      box-shadow: 0 0 12px #39ff14, 0 0 2px #fff;
+    }
+    .neon-btn:hover {
+      background: #39ff14;
+      color: #111;
+      text-shadow: none;
+    }
+    .question {
+      margin-bottom: 18px;
+    }
+    .radio-group label {
+      margin-right: 22px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+.question{
+  font-family: monospace;
+  font-size: large;
+  max-width: 575px;
+}
+
+.container{
+  font-family: monospace;
+  font-size: larger;
+}
+
